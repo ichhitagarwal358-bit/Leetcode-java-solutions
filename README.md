@@ -1,1 +1,1 @@
-# Leetcode-java-solutions
+# DSA-java-solutions
